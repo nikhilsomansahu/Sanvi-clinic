@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none" role="img" aria-label="SANVI CLINIC Serene Therapy Suite Placeholder">
+  <!-- 
+    ======================================================================
+    SANVI CLINIC ASSET REPLACEMENT NOTICE:
+    Replace this SVG file or point your <img> tag to an interior photo
+    of the peaceful Marma & Neuro therapy consultation chamber.
+    Palette: Rose & Bordeaux Luxury (#FF8FA3)
+    ======================================================================
+  -->
+  <defs>
+    <linearGradient id="roomWall" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF6F7" />
+      <stop offset="100%" stop-color="#F7EDEF" />
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF8FA3" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#FAF6F7" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#roomWall)" />
+
+  <!-- Warm Wooden Floor with Rose Undertones -->
+  <path d="M0 380L160 330H640L800 380V500H0V380Z" fill="#E6D2D7" stroke="#4A1526" stroke-width="1.5" />
+  <line x1="280" y1="330" x2="220" y2="500" stroke="#FF8FA3" stroke-opacity="0.4" stroke-width="1" />
+  <line x1="520" y1="330" x2="580" y2="500" stroke="#FF8FA3" stroke-opacity="0.4" stroke-width="1" />
+
+  <!-- Ayurvedic Sacred Mandala on Clinic Wall -->
+  <circle cx="400" cy="180" r="100" fill="none" stroke="#FF8FA3" stroke-width="1" stroke-opacity="0.4" stroke-dasharray="3 4" />
+  <circle cx="400" cy="180" r="60" fill="none" stroke="#4A1526" stroke-width="1" stroke-opacity="0.25" />
+  <circle cx="400" cy="180" r="25" fill="#FAF6F7" stroke="#FF8FA3" stroke-width="1.5" />
+  <circle cx="400" cy="180" r="6" fill="#FF8FA3" />
+
+  <!-- Droni / Holistic Therapy Table -->
+  <rect x="220" y="270" width="360" height="65" rx="14" fill="#4A1526" stroke="#FF8FA3" stroke-width="1.5" />
+  <rect x="235" y="260" width="330" height="20" rx="8" fill="#FAF6F7" stroke="#FF8FA3" stroke-width="1" />
+  <rect x="250" y="335" width="22" height="65" rx="4" fill="#240B13" />
+  <rect x="528" y="335" width="22" height="65" rx="4" fill="#240B13" />
+
+  <!-- Serene Brass Urli Bowl with Floating Petals -->
+  <ellipse cx="140" cy="380" rx="45" ry="16" fill="#C47245" stroke="#8C4328" stroke-width="1.5" />
+  <circle cx="140" cy="378" r="6" fill="#FAF6F7" />
+  <circle cx="125" cy="376" r="4" fill="#FF8FA3" />
+  <circle cx="155" cy="377" r="4" fill="#FF8FA3" />
+
+  <!-- Lamp Ambient Warmth in Signature Rose -->
+  <circle cx="680" cy="220" r="90" fill="url(#lampGlow)" />
+  <line x1="680" y1="120" x2="680" y2="200" stroke="#8C4328" stroke-width="2" />
+  <path d="M660 200H700L690 230H670L660 200Z" fill="#FF8FA3" />
+</svg>

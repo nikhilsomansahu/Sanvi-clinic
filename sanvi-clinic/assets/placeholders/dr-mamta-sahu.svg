@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" fill="none" role="img" aria-label="Dr. Mamta Sahu – Lead Practitioner Portrait Placeholder">
+  <!-- 
+    ======================================================================
+    SANVI CLINIC ASSET REPLACEMENT NOTICE:
+    Replace this SVG file or point your <img> tag to Dr. Mamta Sahu's
+    actual high-resolution photograph (recommended: 600x700px WebP or JPG).
+    Palette: Rose & Bordeaux Luxury (#FF8FA3)
+    ======================================================================
+  -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A1526" />
+      <stop offset="60%" stop-color="#240B13" />
+      <stop offset="100%" stop-color="#681B34" />
+    </linearGradient>
+    <radialGradient id="auraGlow" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#FF8FA3" stop-opacity="0.45" />
+      <stop offset="70%" stop-color="#FF8FA3" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#240B13" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="600" height="700" fill="url(#bgGrad)" />
+  <circle cx="300" cy="300" r="240" fill="url(#auraGlow)" />
+
+  <!-- Sacred Geometry Framing -->
+  <circle cx="300" cy="300" r="220" stroke="#FF8FA3" stroke-width="1.5" stroke-opacity="0.45" stroke-dasharray="4 6" />
+  <circle cx="300" cy="300" r="180" stroke="#FAF6F7" stroke-width="1" stroke-opacity="0.25" />
+
+  <!-- Stylized Elegant Practitioner Silhouette -->
+  <!-- Shoulders & Clinical Coat Silhouette -->
+  <path d="M140 640C140 500 210 460 300 460C390 460 460 500 460 640H140Z" fill="#FAF6F7" fill-opacity="0.95" />
+  <path d="M255 460L300 560L345 460C345 460 390 475 430 520L400 640H200L170 520C210 475 255 460 255 460Z" fill="#F7EDEF" stroke="#FF8FA3" stroke-width="1.8" />
+  
+  <!-- Stethoscope / Ayurvedic Garland Symbolism -->
+  <path d="M250 480C250 540 280 570 300 570C320 570 350 540 350 480" stroke="#4A1526" stroke-width="3" fill="none" stroke-linecap="round" />
+  <circle cx="300" cy="580" r="10" fill="#FF8FA3" stroke="#FAF6F7" stroke-width="2" />
+
+  <!-- Neck & Face Profile -->
+  <path d="M275 410V470H325V410" fill="#E8C496" />
+  <!-- Head Silhouette -->
+  <ellipse cx="300" cy="310" rx="90" ry="115" fill="#E8C496" />
+  <!-- Hair Contour -->
+  <path d="M205 310C205 190 395 190 395 310C395 240 370 200 300 200C230 200 205 240 205 310Z" fill="#211218" />
+  <path d="M210 320C205 390 220 440 250 470C230 420 225 360 225 320Z" fill="#211218" />
+  <path d="M390 320C395 390 380 440 350 470C370 420 375 360 375 320Z" fill="#211218" />
+
+  <!-- Sthapani / Ajna Marma Bindu (Signifying Vedic Wisdom) -->
+  <circle cx="300" cy="285" r="4.5" fill="#FF8FA3" />
+
+  <!-- Lower Banner Typography -->
+  <rect x="50" y="580" width="500" height="90" rx="18" fill="#240B13" fill-opacity="0.95" stroke="#FF8FA3" stroke-width="1.5" />
+  <text x="300" y="618" fill="#FAF6F7" font-family="'Cormorant Garamond', Georgia, serif" font-size="28" font-weight="700" text-anchor="middle" letter-spacing="1">Dr. Mamta Sahu</text>
+  <text x="300" y="648" fill="#FF8FA3" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" text-anchor="middle" letter-spacing="2">LEAD PRACTITIONER • SANVI CLINIC</text>
+</svg>

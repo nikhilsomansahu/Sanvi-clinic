@@ -1,0 +1,20 @@
+{
+  "name": "sanvi-clinic",
+  "version": "1.0.0",
+  "description": "SANVI CLINIC – Neuro & Marma Therapy Center, Torwa, Bilaspur. Production Web Application.",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve -l 3000 .",
+    "start": "npx serve -l 3000 .",
+    "preview": "npx serve ."
+  },
+  "keywords": [
+    "sanvi-clinic",
+    "marma-chikitsa",
+    "neuro-therapy",
+    "bilaspur",
+    "dr-mamta-sahu"
+  ],
+  "author": "SANVI CLINIC",
+  "license": "ISC"
+}

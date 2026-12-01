@@ -1,0 +1,153 @@
+/**
+ * SANVI CLINIC – Neuro & Marma Therapy Center
+ * Design Tokens & CSS Variables
+ * Palette: Rose & Bordeaux Luxury (#FF8FA3 Theme)
+ */
+
+:root {
+  /* ----------------------------------------------------
+     Signature Rose Palette (#ff8fa3) & Regal Bordeaux
+     ---------------------------------------------------- */
+  
+  /* Primary Velvet Rose & Deep Bordeaux */
+  --color-forest-dark: #240B13;      /* Deep midnight velvet wine */
+  --color-forest: #4A1526;           /* Signature rich Ayurvedic Bordeaux */
+  --color-forest-mid: #681B34;       /* Balanced natural deep plum rose */
+  --color-forest-light: #9E2D51;     /* Accent deep rose */
+  --color-forest-soft: #D44E75;      /* Soft rose accent */
+  --color-forest-tint: rgba(255, 143, 163, 0.08);
+
+  /* User's Exact Palette Tokens (#ff8fa3) */
+  --color-rose: #FF8FA3;             /* Signature vibrant rose (#ff8fa3) */
+  --color-rose-light: #FFB3C1;       /* Light luminous blush */
+  --color-rose-soft: #FFCCD5;        /* Soft petal pink */
+  --color-rose-tint: #FFF0F3;        /* Warm rose milk wash */
+  --color-rose-glow: rgba(255, 143, 163, 0.32);
+
+  /* Warm Saffron & Tejas Rose-Golds */
+  --color-saffron-dark: #8C4328;     /* Warm terracotta bronze */
+  --color-saffron: #C47245;          /* Warm spiced coral gold */
+  --color-saffron-light: #FF8FA3;    /* Highlight rose */
+  --color-saffron-soft: #F8B4A6;     /* Pale coral accent */
+  --color-saffron-tint: #FFF2F4;     /* Pale blush wash */
+  --color-saffron-glow: rgba(255, 143, 163, 0.25);
+
+  /* Warm Earth, Alabaster & Rose Sand Backdrops */
+  --color-alabaster: #FAF6F7;        /* Primary luminous warm pearl background */
+  --color-alabaster-pure: #FFFFFF;   /* Pure card white */
+  --color-sand: #F7EDEF;             /* Gentle warm rose-sand container fill */
+  --color-sand-dark: #EFE0E4;        /* Subtle contrast section background */
+  --color-clay: #E6D2D7;             /* Earthy muted rose-clay border/fill */
+  --color-sage: #F6EAED;             /* Medicinal cooling rose-blush tint */
+
+  /* Neutral Ink & Typography */
+  --color-ink: #211218;              /* Deep rose-charcoal ink for high contrast */
+  --color-ink-soft: #38222B;         /* Secondary dark text */
+  --color-ink-muted: #614B54;        /* Supporting descriptive copy */
+  --color-ink-subtle: #735B65;       /* Captions, metadata, placeholders (WCAG AA compliant 5.7:1) */
+  
+  /* Borders & Hairline Dividers */
+  --color-border: rgba(74, 21, 38, 0.12);
+  --color-border-subtle: rgba(74, 21, 38, 0.06);
+  --color-border-medium: rgba(74, 21, 38, 0.22);
+  --color-border-gold: rgba(255, 143, 163, 0.45);
+
+  /* Status Colors */
+  --color-success: #1B7A4D;
+  --color-success-bg: #E8F5EE;
+  --color-warning: #B4691B;
+  --color-warning-bg: #FCF4EB;
+  --color-error: #A82D2D;
+  --color-error-bg: #FAEEEE;
+
+  /* ----------------------------------------------------
+     Typography System
+     ---------------------------------------------------- */
+  --font-serif: 'Cormorant Garamond', Garamond, 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.25rem;     /* 20px */
+  --text-2xl: 1.5rem;     /* 24px */
+  --text-3xl: 1.875rem;   /* 30px */
+  --text-4xl: 2.25rem;    /* 36px */
+  --text-5xl: 3rem;       /* 48px */
+  --text-6xl: 3.75rem;    /* 60px */
+
+  /* Line Heights */
+  --leading-none: 1;
+  --leading-tight: 1.15;
+  --leading-snug: 1.3;
+  --leading-normal: 1.55;
+  --leading-relaxed: 1.7;
+
+  /* Letter Spacing */
+  --tracking-tighter: -0.03em;
+  --tracking-tight: -0.015em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.04em;
+  --tracking-wider: 0.08em;
+  --tracking-widest: 0.16em;
+
+  /* ----------------------------------------------------
+     Spacing System
+     ---------------------------------------------------- */
+  --space-1: 0.25rem;     /* 4px */
+  --space-2: 0.5rem;      /* 8px */
+  --space-3: 0.75rem;     /* 12px */
+  --space-4: 1rem;        /* 16px */
+  --space-5: 1.25rem;     /* 20px */
+  --space-6: 1.5rem;      /* 24px */
+  --space-8: 2rem;        /* 32px */
+  --space-10: 2.5rem;     /* 40px */
+  --space-12: 3rem;       /* 48px */
+  --space-16: 4rem;       /* 64px */
+  --space-20: 5rem;       /* 80px */
+  --space-24: 6rem;       /* 96px */
+
+  /* ----------------------------------------------------
+     Layout & Container Tokens
+     ---------------------------------------------------- */
+  --container-max: 1240px;
+  --container-wide: 1360px;
+  --container-narrow: 860px;
+  --container-padding: clamp(1rem, 4vw, 2.5rem);
+
+  /* ----------------------------------------------------
+     Elevation, Shadows & Borders
+     ---------------------------------------------------- */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+  --radius-pill: 9999px;
+
+  --shadow-subtle: 0 2px 10px rgba(36, 11, 19, 0.03);
+  --shadow-card: 0 6px 24px -4px rgba(36, 11, 19, 0.06);
+  --shadow-hover: 0 12px 32px -6px rgba(74, 21, 38, 0.12);
+  --shadow-elevated: 0 20px 48px -10px rgba(74, 21, 38, 0.18);
+  --shadow-glow: 0 0 28px rgba(255, 143, 163, 0.35);
+
+  /* ----------------------------------------------------
+     Motion & Transitions
+     ---------------------------------------------------- */
+  --transition-fast: 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-base: 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-smooth: 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-slow: 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Z-Index Hierarchy */
+  --z-negative: -1;
+  --z-normal: 1;
+  --z-sticky: 100;
+  --z-header: 500;
+  --z-drawer: 800;
+  --z-modal: 1000;
+  --z-toast: 1100;
+}
