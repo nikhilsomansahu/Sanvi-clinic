@@ -16,5 +16,8 @@
     "dr-mamta-sahu"
   ],
   "author": "SANVI CLINIC",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.1.1"
+  }
 }
